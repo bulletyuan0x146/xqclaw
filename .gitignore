@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local auth state and probe outputs. These may contain cookies or private posts.
+.xueqiu/
