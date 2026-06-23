@@ -4,7 +4,7 @@ from typing import Any
 
 from playwright.async_api import Browser, BrowserContext, Playwright
 
-from xqclaw2.paths import STATE_FILE
+from xqclaw.paths import STATE_FILE
 
 
 async def launch_browser(playwright: Playwright, headless: bool) -> Browser:

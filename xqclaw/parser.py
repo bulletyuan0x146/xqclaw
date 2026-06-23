@@ -5,7 +5,7 @@ import re
 from html.parser import HTMLParser
 from typing import Any
 
-from xqclaw2.models import ParsedPost
+from xqclaw.models import ParsedPost
 
 
 class TextExtractor(HTMLParser):

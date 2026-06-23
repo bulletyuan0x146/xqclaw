@@ -6,12 +6,12 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from xqclaw2.config import ensure_config, get_provider_config, load_config
-from xqclaw2.crawler import fetch_home_timeline_pages
-from xqclaw2.parser import parse_home_timeline
-from xqclaw2.paths import CONFIG_FILE, DB_FILE
-from xqclaw2.storage import Storage
-from xqclaw2.summarizer import PROMPT_VERSION, summarize_posts, write_summary_markdown
+from xqclaw.config import ensure_config, get_provider_config, load_config
+from xqclaw.crawler import fetch_home_timeline_pages
+from xqclaw.parser import parse_home_timeline
+from xqclaw.paths import CONFIG_FILE, DB_FILE
+from xqclaw.storage import Storage
+from xqclaw.summarizer import PROMPT_VERSION, summarize_posts, write_summary_markdown
 
 
 def format_ts(value: int | None) -> str:

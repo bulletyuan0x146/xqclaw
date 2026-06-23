@@ -8,10 +8,10 @@ from typing import Any
 
 from dotenv import load_dotenv
 
-from xqclaw2.paths import CONFIG_FILE, PROJECT_ENV_FILE, STATE_ENV_FILE
+from xqclaw.paths import CONFIG_FILE, PROJECT_ENV_FILE, STATE_ENV_FILE
 
 
-DEFAULT_CONFIG = """# xqclaw2 local configuration. Do not commit real API keys.
+DEFAULT_CONFIG = """# xqclaw local configuration. Do not commit real API keys.
 
 [llm]
 default_provider = "openai"

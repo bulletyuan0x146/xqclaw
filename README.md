@@ -1,4 +1,4 @@
-# xqclaw2
+# xqclaw
 
 雪球关注动态采集与总结项目。
 
@@ -39,26 +39,26 @@ uv run python tools/xueqiu_probe.py login
 抓取关注流并保存到 SQLite：
 
 ```bash
-uv run xqclaw2 fetch --max-pages 3
+uv run xqclaw fetch --max-pages 3
 ```
 
 查看本地数据库统计：
 
 ```bash
-uv run xqclaw2 stats
+uv run xqclaw stats
 ```
 
 查看已入库作者：
 
 ```bash
-uv run xqclaw2 authors
-uv run xqclaw2 authors --search 飞
+uv run xqclaw authors
+uv run xqclaw authors --search 飞
 ```
 
 默认数据库位置：
 
 ```text
-.xueqiu/data/xqclaw2.sqlite3
+.xueqiu/data/xqclaw.sqlite3
 ```
 
 ## LLM Config
@@ -66,13 +66,13 @@ uv run xqclaw2 authors --search 飞
 创建本地配置模板：
 
 ```bash
-uv run xqclaw2 init-config
+uv run xqclaw init-config
 ```
 
 查看可用 provider：
 
 ```bash
-uv run xqclaw2 providers
+uv run xqclaw providers
 ```
 
 配置文件位置：
@@ -101,32 +101,32 @@ DASHSCOPE_API_KEY="..."
 总结最近 24 小时：
 
 ```bash
-uv run xqclaw2 summarize --since-hours 24
+uv run xqclaw summarize --since-hours 24
 ```
 
 切换 provider/model：
 
 ```bash
-uv run xqclaw2 summarize --provider deepseek --model deepseek-chat
-uv run xqclaw2 summarize --provider qwen --model qwen-plus
+uv run xqclaw summarize --provider deepseek --model deepseek-chat
+uv run xqclaw summarize --provider qwen --model qwen-plus
 ```
 
 只总结指定作者，作者名使用精确匹配：
 
 ```bash
-uv run xqclaw2 summarize --since-hours 24 --author 飞翔芸 --provider deepseek
+uv run xqclaw summarize --since-hours 24 --author 飞翔芸 --provider deepseek
 ```
 
 多个作者：
 
 ```bash
-uv run xqclaw2 summarize --since-hours 24 --author 飞翔芸 --author 7X24快讯 --provider deepseek
+uv run xqclaw summarize --since-hours 24 --author 飞翔芸 --author 7X24快讯 --provider deepseek
 ```
 
 也可以用文件指定作者，每行一个作者名：
 
 ```bash
-uv run xqclaw2 summarize --since-hours 24 --author-file authors.txt --provider deepseek
+uv run xqclaw summarize --since-hours 24 --author-file authors.txt --provider deepseek
 ```
 
 总结会保存到 SQLite 的 `summaries` 表和 Markdown 文件：
@@ -140,25 +140,25 @@ uv run xqclaw2 summarize --since-hours 24 --author-file authors.txt --provider d
 每 15 分钟抓一次：
 
 ```bash
-uv run xqclaw2 run --interval-minutes 15 --max-pages 3
+uv run xqclaw run --interval-minutes 15 --max-pages 3
 ```
 
 每次抓取后也生成最近 24 小时总结：
 
 ```bash
-uv run xqclaw2 run --interval-minutes 15 --max-pages 3 --summarize --summarize-since-hours 24
+uv run xqclaw run --interval-minutes 15 --max-pages 3 --summarize --summarize-since-hours 24
 ```
 
 自动总结时也可以限制作者：
 
 ```bash
-uv run xqclaw2 run --interval-minutes 15 --max-pages 3 --summarize --author 飞翔芸 --provider deepseek
+uv run xqclaw run --interval-minutes 15 --max-pages 3 --summarize --author 飞翔芸 --provider deepseek
 ```
 
 测试循环可以限制次数：
 
 ```bash
-uv run xqclaw2 run --interval-minutes 15 --max-iterations 1
+uv run xqclaw run --interval-minutes 15 --max-iterations 1
 ```
 
 ## Probe

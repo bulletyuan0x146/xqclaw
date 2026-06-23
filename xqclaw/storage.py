@@ -6,7 +6,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
-from xqclaw2.models import ParsedPost
+from xqclaw.models import ParsedPost
 
 
 SCHEMA = """

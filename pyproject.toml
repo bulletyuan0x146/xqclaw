@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "xqclaw2"
+name = "xqclaw"
 version = "0.1.0"
 description = "Probe Xueqiu following timeline APIs before building the summarizer."
 requires-python = ">=3.11"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-xqclaw2 = "xqclaw2.cli:main"
+xqclaw = "xqclaw.cli:main"
 
 [tool.ruff]
 line-length = 100

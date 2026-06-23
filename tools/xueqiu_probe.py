@@ -26,8 +26,8 @@ except ModuleNotFoundError as error:
         "  python -m pip install -e ."
     ) from error
 
-from xqclaw2.browser import launch_browser, new_context
-from xqclaw2.paths import STATE_DIR, STATE_FILE, XUEQIU_HOME
+from xqclaw.browser import launch_browser, new_context
+from xqclaw.paths import STATE_DIR, STATE_FILE, XUEQIU_HOME
 
 
 OUTPUT_DIR = STATE_DIR / "probe_outputs"

@@ -5,12 +5,12 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from xqclaw2.config import ProviderConfig
-from xqclaw2.llm import OpenAICompatibleClient
-from xqclaw2.paths import SUMMARY_DIR
+from xqclaw.config import ProviderConfig
+from xqclaw.llm import OpenAICompatibleClient
+from xqclaw.paths import SUMMARY_DIR
 
 
-PROMPT_VERSION = "xqclaw2-summary-v1"
+PROMPT_VERSION = "xqclaw-summary-v1"
 
 
 def format_ms(value: int | None) -> str:

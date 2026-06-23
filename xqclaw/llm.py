@@ -5,7 +5,7 @@ import urllib.error
 import urllib.request
 from dataclasses import dataclass
 
-from xqclaw2.config import ProviderConfig, read_api_key
+from xqclaw.config import ProviderConfig, read_api_key
 
 
 @dataclass(frozen=True)

@@ -6,8 +6,8 @@ from typing import Any
 
 from playwright.async_api import Response, async_playwright
 
-from xqclaw2.browser import launch_browser, new_context
-from xqclaw2.paths import STATE_FILE, XUEQIU_HOME
+from xqclaw.browser import launch_browser, new_context
+from xqclaw.paths import STATE_FILE, XUEQIU_HOME
 
 
 HOME_TIMELINE_PATH = "/v4/statuses/home_timeline.json"

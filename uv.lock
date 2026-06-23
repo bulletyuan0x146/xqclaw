@@ -129,7 +129,7 @@ wheels = [
 ]
 
 [[package]]
-name = "xqclaw2"
+name = "xqclaw"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
